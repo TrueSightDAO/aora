@@ -1,6 +1,6 @@
 # Aora Module 2 — Supply Chain: Bean to Bar to You
 
-*English canonical · v0.1 · 2026-06-04 · TrueSight DAO / Agroverse*
+*English canonical · v0.2 · 2026-06-04 · TrueSight DAO / Agroverse*
 
 ---
 
@@ -12,7 +12,7 @@ other side of the world. They pack, track, store, roast, crack, grind, brew, and
 mold; and at the end they **scan the bar's QR code and watch it remember its own
 journey** on a public ledger.
 
-The module is built from **eight atomic exercises (SC-1 … SC-8)**. Like Module 1,
+The module is built from **nine atomic exercises (SC-1 … SC-9)**. Like Module 1,
 a session picks by setting, time, and group; every exercise has a live version
 and fallbacks. Module 1 ends with a dried bean; this module begins with one.
 
@@ -24,7 +24,8 @@ and fallbacks. Module 1 ends with a dried bean; this module begins with one.
 2. **Every hand adds something:** the packer, the shipper, the keeper, the roaster, the maker.
 3. **Heat unlocks the flavor the forest put in** — roasting is cooking the forest's work.
 4. **Nothing is wasted:** the shell becomes tea, the nib becomes chocolate.
-5. **The bar remembers where it came from** — scan it and it tells you its story.
+5. **Chocolate tastes like the place it grew.** Same recipe, different forest — different flavor.
+6. **The bar remembers where it came from** — scan it and it tells you its story.
 
 ## Who it's for
 
@@ -54,11 +55,13 @@ module is where mentor war-stories land naturally ("my product travels too…").
 | SC-5 Grind: nibs to liquid | ◐ | ✔ | ◐ | ✔ | — |
 | SC-6 Brew the cup | ◐ | ✔ | ◐ | ✔ | ◐ |
 | SC-7 Make the bar | — | ✔ | ◐ | ✔ | — |
-| SC-8 Scan the story (finale) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| SC-8 Taste the place (tasting) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| SC-9 Scan the story (finale) | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 > **Workshop note:** SC-4 (crack & winnow) is the module's no-fire hero — it is
-> fully live in a library. SC-8 runs everywhere and should close **every**
-> session of this module regardless of setting.
+> fully live in a library. SC-8 and SC-9 run everywhere; SC-8 → SC-9 is the
+> module's natural closing pair (taste the farms blind, then scan to reveal
+> them), and SC-9 should close **every** session regardless of setting.
 
 ---
 
@@ -154,19 +157,55 @@ module is where mentor war-stories land naturally ("my product travels too…").
 - **Live (kitchen/factory):** Melt finished chocolate, fill polycarbonate molds
   (the same 4-cavity 50 g format Agroverse uses), tap out the bubbles, chill,
   unmold, wrap. Each pod takes a bar — and gives one away.
-- **Fallback (workshop):** **Taste ladder** instead of molding: 100% → 85% → 70%
-  → milk. Children place each on a board from "all bean" to "all sugar" and find
-  their own spot — there is no wrong answer, but now they *know what percent means*.
-- **Materials:** chocolate, molds, scraper, fridge access (live); taste-ladder squares + board (fallback)
+- **Fallback (workshop):** run **SC-8 Flight B** (the concentration ladder) in
+  this slot instead of molding — same learning target ("what does percent
+  mean?"), no heat required.
+- **Materials:** chocolate, molds, scraper, fridge access (live); see SC-8 for fallback materials
 - **Cross-link:** the mold itself connects to the Brazil mold-design work-stream (27.5 × 17.5 cm polycarbonate, 4 × 50 g cavities) — the bar the children mold is the same bar the program ships.
 
-### SC-8 · Scan the story — the finale, every setting
+### SC-8 · Taste the place — chocolate tasting, every setting
+
+- **Big idea:** Chocolate tastes like the place it grew — and like how much of the bean is in it.
+- **Senses:** taste, smell, see — the module's anchor tasting moment
+- **Duration:** 25–35 min (both flights) / 15–20 min (one flight)
+- **How it runs (everywhere):** A real tasting, run like the pros but scored
+  like a game. Teach the ritual once — *look, snap by the ear, smell, then let
+  it melt (no chewing!)* — then run two blind flights:
+  - **Flight A — Same %, different farms (terroir).** Two or three bars at the
+    same concentration (e.g. 70%), each from a different farm, each with its
+    serialized QR code, served blind as A / B / C. Children describe each square
+    with a child-simple tasting wheel (fruity / nutty / flowery / smoky /
+    earthy), vote for favorites, then guess which farm card matches which
+    square. **The reveal is the scan:** each pod scans the QR and the bar
+    announces its own farm — terroir made tangible, and the direct hand-off
+    into SC-9.
+  - **Flight B — Same farm, different %.** One farm's beans at 100% → 85% →
+    70% → milk. Children place each square on a board from "all bean" to "all
+    sugar" and find their own spot — no wrong answers, but now *percent* means
+    something. (This flight is also SC-7's no-fire fallback.)
+- **Materials:** single-origin bars (same % across ≥2 farms) with QR codes;
+  one farm's concentration ladder; tasting mats (A/B/C circles + tasting-wheel
+  words); water for palate resets; farm cards (photo + name) for the matching game
+- **Facilitation notes:** Flight A before Flight B (palates are freshest for
+  the subtle comparison); milk chocolate always last (it swamps everything
+  after it); the Agroverse cacao tasting wheel is the adult reference — the
+  child mat uses the five simple words above.
+- **Mentor prompt:** "Same recipe, different forest, different flavor — where
+  does *your* work taste of the place it was made?" (Calls back to AF-1: the
+  forest the children investigated is literally in the flavor.)
+- **Sourcing note (China legs):** the terroir flight needs same-% bars from at
+  least two distinct farms/shipments in Agroverse stock (e.g. different AGL
+  batches) — confirm availability and customs path early; see open questions.
+
+### SC-9 · Scan the story — the finale, every setting
 
 - **Big idea:** The bar remembers where it came from — scan it and it tells you.
 - **Senses:** see, create
 - **Duration:** 15–20 min
 - **How it runs (everywhere):** Each pod gets a real Agroverse bar with its
-  serialized QR code. Scan → the bar's page: which farm, which shipment (the
+  serialized QR code (if SC-8 ran, the tasting-flight bars are already in hand
+  and already scanned once — now follow one bar's trail all the way down).
+  Scan → the bar's page: which farm, which shipment (the
   same `CP…BR` style journey from SC-1), the ledger trail. Children retell the
   bar's story backwards — bar → grinder → roaster → warehouse → ship → ferment →
   pod → tree → forest — each child takes one step. The chain of memory *is* the
@@ -186,21 +225,23 @@ module is where mentor war-stories land naturally ("my product travels too…").
 
 **Workshop salon — 90 min, ~25 children + mentors (China cities default)**
 1. Arrival: world map + tracking-number trace on the wall (10')
-2. SC-1 fallback — pack the mini-sack, name the bean (20')
+2. SC-1 fallback — pack the mini-sack, name the bean (15')
 3. SC-4 live — crack & winnow; husk tea brewing while hands work (25')
-4. SC-7 fallback — taste ladder (15')
-5. SC-8 — scan the story + backwards chain (15')
+4. SC-8 — taste the place: Flight A (farms, blind) + Flight B if time (25')
+5. SC-9 — scan the story + backwards chain (10')
 6. Circle: every child names one hand that helped their bar (5')
 
-**Kitchen session — 2.5 h:** SC-1 → SC-3 (oven) → SC-4 → SC-5 → SC-6 → SC-8;
-SC-7 molding if time and fridge allow.
+**Kitchen session — 2.5 h:** SC-1 → SC-3 (oven) → SC-4 → SC-5 → SC-6 → SC-8
+(both flights) → SC-9; SC-7 molding if time and fridge allow.
 
 **Factory / warehouse legs (Brazil, SF):** SC-2 and SC-3/SC-5 live with the
-technician or Kirsten/Matheus; close with SC-8 at the stacked sacks themselves.
+technician or Kirsten/Matheus; SC-8 Flight A tasted next to the stacked sacks
+themselves, then close with SC-9.
 
 ## Evidence & credentialing
 
-Session evidence: pod photo, exercises run, the SC-8 scan event (which can land
+Session evidence: pod photo, exercises run, SC-8 tasting mats (each pod's flavor
+votes + farm guesses), and the SC-9 scan event (which can land
 as a Lineage/ledger record per bar). The give-one-bar-away from SC-7 doubles as
 the program's outward ripple — each gifted bar carries a scannable story.
 
@@ -208,5 +249,6 @@ the program's outward ripple — each gifted bar carries a scannable story.
 
 1. Customs/food-import path for roasted beans, liquor, ceremonial cacao, and finished QR bars into China for the July events — what quantity is unproblematic in luggage vs. needs paperwork?
 2. Venue power + food-handling rules per city (decides SC-3 live vs. jar fallback, SC-7 molding vs. taste ladder).
-3. Connectivity check for SC-8 QR target pages from mainland networks (see China note above) — coordinate with the tech-side GitHub/Gitee discussion.
+3. Connectivity check for SC-9 QR target pages from mainland networks (see China note above) — coordinate with the tech-side GitHub/Gitee discussion.
 4. One mentor per session to anchor SC-2's "my product travels too" thread — Evan's network?
+5. SC-8 terroir flight sourcing: confirm ≥2 same-concentration single-origin bars from distinct farms/shipments in Agroverse stock for July, plus the customs path for bringing tasting quantities into China.
